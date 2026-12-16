@@ -1,0 +1,15 @@
+
+# Zine build output
+public/
+
+# Zig build artifacts (if using Zig build integration)
+.zig-cache/
+zig-out/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
