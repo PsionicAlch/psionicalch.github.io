@@ -1,0 +1,19 @@
+<extend template="base.shtml">
+
+<title id="title">PsionicAlch</title>
+
+<head id="head">
+	<meta name="google-site-verification" content="5o2WdX_SRApKTlkPHrc1ttbJfYOVkpKDiYPXow9SfKU">
+</head>
+
+<body id="body">
+	<main class="home">
+		<h1>Software, Freedom, and the Joy of Understanding How Things Actually Work</h1>
+
+		<p>Hey! My name is <a href="/about">Jean-Jacques Strydom</a>. I'm a software developer and Linux enthusiast. I believe that software should be owned outright by the end user and that technology should be developed to better the lives of everyone who uses it. I believe in understanding what you use and questioning the decisions made on your behalf by your would-be corporate overlords.</p>
+
+		<p>On this site you'll see my random ramblings about C (especially the C99 variant), Linux, Vim, systems programming and occasionally my opinions about the broader tech industry. Sometimes I'll share things that I've learned. Sometimes I'll document the things I've built. Sometimes I'll tell you what I think about the current events in technology.</p>
+
+		<p>This is my little corner of the internet. Expect code. Expect experiments. Expect deep dives. Expect opinions.</p>
+	</main>
+</body>

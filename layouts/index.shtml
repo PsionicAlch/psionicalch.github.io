@@ -1,8 +1,0 @@
-<extend template="base.shtml">
-<head id="head">
-	<meta name="google-site-verification" content="5o2WdX_SRApKTlkPHrc1ttbJfYOVkpKDiYPXow9SfKU">
-</head>
-<body id="body">
-	<h1 :text="$page.title"></h1>
-	<div :html="$page.content()"></div>
-</body>

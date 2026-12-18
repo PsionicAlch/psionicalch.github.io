@@ -3,34 +3,39 @@
 	<head id="head">
 		<meta charset="utf-8">
 		<meta name="viewport" content="initial-scale=1">
-		<title :text="$site.title"></title>
+
+		<title id="title"><super></title>
+
+		<link type="text/css" rel="stylesheet" href="$site.asset('reset.css').link()">
+		<link type="text/css" rel="stylesheet" href="$site.asset('jetbrains.css').link()">
 		<link type="text/css" rel="stylesheet" href="$site.asset('style.css').link()">
-		<link type="text/css" rel="stylesheet" href="$site.asset('highlight.css').link()">
-		<!-- mathtex -->
-		<link type="text/css" rel="stylesheet" href="$site.asset('Temml-Local.css').link()">
-		<script defer src="$site.asset('temml.min.js').link()"></script>
-		<script defer src="$site.asset('render-mathtex.js').link()"></script>
-		<!-- /mathtex -->
+
 		<super>
 	</head>
-	<body id="body">
-		<h1 class="site-title" :text="$site.title"></h1>
+
+	<body id="body" class="container">
 		<nav>
-			<a href="$site.page('').link()">Home</a>
-			&nbsp; • &nbsp;
-			<a href="$site.page('about').link()">About</a>
-			&nbsp; • &nbsp;
-			<a href="$site.page('blog').link()">Blog</a>
-			<ctx :if="$site.page('devlog').subpages().first?()">
-				&nbsp; • &nbsp;
-				<a href="$if.link()">Devlog</a>
-			</ctx>
+			<h3><a href="$site.index().link()">psionic@lch:~$</a></h3>
+
+			<ul>
+				<li><a href="$site.page('c').link()">[ C ]</a></li>
+				<li><a href="$site.page('vim').link()">[ VIM ]</a></li>
+				<li><a href="$site.page('linux').link()">[ Linux ]</a></li>
+				<li><a href="$site.page('opinions').link()">[ Opinions ]</a></li>
+			</ul>
 		</nav>
+
 		<super>
+
 		<footer>
-			<hr>
-			<h5>SITE UNDER CONSTRUCTION</h5>
-			<img src="$site.asset('under-construction.gif').link()" width=90>
+			<p> PsionicAlch <span :text="$build.generated.format('2006')"></span></p>
+
+			<p>Made with 󰋑 using <a href="https://zine-ssg.io/" target="_blank" rel="noopener noreferrer">Zine</a></p>
+
+			<ul>
+				<li><a href="$site.page('about').link()">[ About ]</a></li>
+				<li><a href="$site.page('privacy').link()">[ Privacy Policy ]</a></li>
+			</ul>
 		</footer>
 	</body>
 </html>

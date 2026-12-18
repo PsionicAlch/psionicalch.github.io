@@ -1,0 +1,5 @@
+---
+.title = "Homepage",
+.date = .date("1999-10-13T00:00:00"),
+.layout = "index.shtml",
+---
