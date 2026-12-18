@@ -1,5 +1,51 @@
----
-.title = "Homepage",
-.date = .date("1999-10-13T00:00:00"),
-.layout = "index.shtml",
----
+<extend template="base.shtml">
+
+<title id="title">About Me | PsionicAlch | Software, Linux, &amp; C</title>
+
+<head id="head">
+	<meta name="description" content="Meet Jean-Jacques Strydom, the developer behind PsionicAlch. Explore my thoughts on C, Linux, Vim, software freedom, artificial intelligence, and technology.">
+
+	<meta name="author" content="Jean-Jacques Strydom">
+	<meta name="robots" content="index, follow">
+
+	<link rel="canonical" href="https://psionicalch.github.io/about/">
+
+	<meta property="og:type" content="profile">
+	<meta property="og:site_name" content="PsionicAlch">
+	<meta property="og:title" content="About Me | PsionicAlch | Software, Linux, &amp; C">
+	<meta property="og:description" content="A little about the developer behind PsionicAlch, my approach to software freedom and the things I write about.">
+	<meta property="og:url" content="https://psionicalch.github.io/about/">
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="About Me | PsionicAlch | Software, Linux, &amp; C">
+	<meta name="twitter:description" content="A little about the developer behind PsionicAlch, my approach to software freedom and the things I write about.">
+</head>
+
+<body id="body">
+	<main>
+		<h1>What You Will Find Here</h1>
+
+		<p>If you came here hoping to find yet another generic programming blog, then unfortunately for you, you're in the wrong place. This site is designed and developed to be a place where I can dump my thoughts and ideas as well as share the beauty of C and Linux with others.</p>
+
+		<p>For now you'll find 4 main subjects here (although there might be more in the future):</p>
+
+		<ul>
+			<li><strong><a href="$site.page('c').link()">C:</a></strong>
+			Systems programming, memory management, data structures, portability and building software from the ground up.</li>
+			<li><strong><a href="$site.page('linux').link()">Linux:</a></strong>
+			Debian, distributions, window managers, command-line tools, and the freedom to customise your operating system.</li>
+			<li><strong><a href="$site.page('vim').link()">Vim:</a></strong>
+			Configuration, productivity, keyboard-driven workflows, and getting the most out of a remarkably capable editor.</li>
+			<li><strong><a href="$site.page('opinions').link()">Opinions:</a></strong>
+			My thoughts on software development, artificial intelligence, proprietary ecosystems, open-source software, vendor lock-in, and the wider technology industry.</li>
+		</ul>
+
+		<p>I have opinions about the direction technology is heading and I don't intend to pretend otherwise. I'll happily question the growing dependence on third-party packages, criticise questionable business practices, discuss the implications of AI, and challenge whatever industry trend happens to catch my attention or threaten free software.</p>
+
+		<p>Maybe you agree with me. Maybe you don't. Either way is fine with me. I'd rather have an interesting disagreement than live in an echo chamber.</p>
+
+		<h2>Get In Touch</h2>
+
+		<p>As you may, or may not have noticed by now, there is no comment section. But if you have any questions, comments, or concerns you want to share with me, feel free to email me: <a href="mailto:psionicalch@gmail.com">psionicalch@gmail.com</a></p>
+	</main>
+</body>

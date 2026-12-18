@@ -1,8 +1,24 @@
 <extend template="base.shtml">
 
-<title id="title">PsionicAlch</title>
+<title id="title">PsionicAlch | C, Linux, Vim &amp; Software Freedom</title>
 
 <head id="head">
+	<meta name="description" content="I'm Jean-Jacques Strydom. I write about C programming, Linux, Vim, systems programming, software freedom, and my opinions on the tech industry.">
+	<meta name="author" content="Jean-Jacques Strydom">
+	<meta name="robots" content="index, follow">
+
+	<link rel="canonical" href="https://psionicalch.github.io/">
+
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="PsionicAlch">
+	<meta property="og:title" content="PsionicAlch | C, Linux, Vim &amp; Software Freedom">
+	<meta property="og:description" content="Code, experiments, deep dives, and opinions. Exploring C, Linux, Vim, and the freedom to own and control the software we use.">
+	<meta property="og:url" content="https://psionicalch.github.io/">
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="PsionicAlch | C, Linux, Vim &amp; Software Freedom">
+	<meta name="twitter:description" content="Code experiments, deep dives, and opinions. Exploring C, Linux, Vim, and the freedom to own and control the software we use.">
+
 	<meta name="google-site-verification" content="5o2WdX_SRApKTlkPHrc1ttbJfYOVkpKDiYPXow9SfKU">
 </head>
 
