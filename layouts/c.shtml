@@ -1,0 +1,45 @@
+<extend template="base.shtml">
+
+<title id="title">C Programming Tutorials | PsionicAlch</title>
+
+<head id="head">
+	<meta name="description" content="Practical C programming tutorials focused on C99. Learn by building working software, exploring systems programming, memory management, data structures, and more.">
+	<meta name="author" content="Jean-Jacques Strydom">
+	<meta name="robots" content="index, follow">
+
+	<link rel="canonical" href="https://psionicalch.github.io/c/">
+
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="PsionicAlch">
+	<meta property="og:title" content="C Programming Tutorials | PsionicAlch">
+	<meta property="og:description" content="Practical C99 tutorials focused on building working software. Explore programming fundamentals, memory management, data structures, systems programming, and more.">
+	<meta property="og:url" content="https://psionicalch.github.io/c/">
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="C Programming Tutorials | PsionicAlch">
+	<meta name="twitter:description" content="Practical C99 tutorials focused on building working software. Explore programming fundamentals, memory management, data structures, systems programming, and more.">
+</head>
+
+<body id="body">
+	<main class="home">
+		<h1>C Programming</h1>
+
+		<p>C is objectively the best programming language that will ever exist. It's more than capable enough to build absolutely anything you want whilst still only having 37 reserved keywords. All the tutorials on this site will be focused on C99 which came out back in 1999. By using C99 we'll spend less time relearning the language and more time actually building things in the language. All of these tutorials are focused on practicality. The goal of every tutorial is to end up with working software that you can actually use.</p>
+
+		<h2>Articles</h2>
+
+		<p :if="$page.leaves().len.eq(0)">
+			Yeah... I'm still working on writing some articles.
+			Just give me a sec and come back later.
+		</p>
+
+		<div class="article-grid" :loop="$page.leaves()">
+			<article class="article-card">
+				<h3>
+					<a href="$loop.it.link()" :text="$loop.it.title"></a>
+				</h3>
+				<p :text="$loop.it.description"></p>
+			</article>
+		</div>
+	</main>
+</body>

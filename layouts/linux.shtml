@@ -1,0 +1,45 @@
+<extend template="base.shtml">
+
+<title id="title">Linux Tutorials | PsionicAlch</title>
+
+<head id="head">
+	<meta name="description" content="Linux tutorials covering distributions, system administration, command-line tools, window managers, shell scripting, and desktop customisation.">
+	<meta name="author" content="Jean-Jacques Strydom">
+	<meta name="robots" content="index, follow">
+
+	<link rel="canonical" href="https://psionicalch.github.io/vim/">
+
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="PsionicAlch">
+	<meta property="og:title" content="Linux Tutorials | PsionicAlch">
+	<meta property="og:description" content="Linux tutorials covering distributions, system administration, command-line tools, window managers, shell scripting, and desktop customisation.">
+	<meta property="og:url" content="https://psionicalch.github.io/vim/">
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Linux Tutorials | PsionicAlch">
+	<meta name="twitter:description" content="Linux tutorials covering distributions, system administration, command-line tools, window managers, shell scripting, and desktop customisation.">
+</head>
+
+<body id="body">
+	<main class="home">
+		<h1>Linux</h1>
+
+		<p>Linux is objectively one of the greatest things to have happened to personal computing. It's free, open source, ridiculously customisable, and gives you control over your own machine instead of deciding how you should use it. Whether you're running a minimal window manager, configuring your entire desktop from scratch, tinkering with shell scripts, or just trying to get the most out of your hardware, there's always something new to learn. These articles will cover Linux distributions, system administration, command-line tools, window managers, customisation, and everything else that makes Linux so much fun to use.</p>
+
+		<h2>Articles</h2>
+
+		<p :if="$page.leaves().len.eq(0)">
+			Yeah... I'm still working on writing some articles.
+			Just give me a sec and come back later.
+		</p>
+
+		<div class="article-grid" :loop="$page.leaves()">
+			<article class="article-card">
+				<h3>
+					<a href="$loop.it.link()" :text="$loop.it.title"></a>
+				</h3>
+				<p :text="$loop.it.description"></p>
+			</article>
+		</div>
+	</main>
+</body>

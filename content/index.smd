@@ -2,4 +2,18 @@
 .title = "Home Page",
 .date = .date("1999-10-13T00:00:00"),
 .layout = "home.shtml",
+.alternatives = [
+    .{
+        .name = "sitemap",
+        .type = "application/xml",
+        .layout = "sitemap.xml",
+        .output = "sitemap.xml",
+    },
+    .{
+        .name = "rss",
+        .type = "application/rss+xml",
+        .layout = "rss.xml",
+        .output = "rss.xml",
+    },
+],
 ---

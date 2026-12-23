@@ -1,0 +1,9 @@
+For each article's frontmatter, add:
+
+```
+.custom = {
+    "rss": true,
+},
+```
+
+For articles, I'd recommend writing a short .description in the frontmatter rather than relying on the entire article as the summary.

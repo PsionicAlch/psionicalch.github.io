@@ -1,0 +1,45 @@
+<extend template="base.shtml">
+
+<title id="title">Vim Tutorials | PsionicAlch</title>
+
+<head id="head">
+	<meta name="description" content="Vim tutorials covering modal editing, configuration, plugins, keyboard-driven workflows, and getting the most out of one of the greatest text editors ever created.">
+	<meta name="author" content="Jean-Jacques Strydom">
+	<meta name="robots" content="index, follow">
+
+	<link rel="canonical" href="https://psionicalch.github.io/vim/">
+
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="PsionicAlch">
+	<meta property="og:title" content="Vim Tutorials | PsionicAlch">
+	<meta property="og:description" content="Vim tutorials covering modal editing, configuration, plugins, keyboard-driven workflows, and getting the most out of one of the greatest text editors ever created.">
+	<meta property="og:url" content="https://psionicalch.github.io/vim/">
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Vim Tutorials | PsionicAlch">
+	<meta name="twitter:description" content="Vim tutorials covering modal editing, configuration, plugins, keyboard-driven workflows, and getting the most out of one of the greatest text editors ever created.">
+</head>
+
+<body id="body">
+	<main class="home">
+		<h1>Vim</h1>
+
+		<p>Vim is objectively one of the greatest text editors ever created. It can be intimidating at first, especially when you're staring at an empty buffer wondering how the hell you're supposed to get out of the thing, but once you get comfortable with it, you'll wonder how you ever managed without it. And the best part is that Vim basically ships with every Linux distro under the sun. These articles will cover everything from the basics of modal editing to configuration, plugins, workflows, and making Vim your own.</p>
+
+		<h2>Articles</h2>
+
+		<p :if="$page.leaves().len.eq(0)">
+			Yeah... I'm still working on writing some articles.
+			Just give me a sec and come back later.
+		</p>
+
+		<div class="article-grid" :loop="$page.leaves()">
+			<article class="article-card">
+				<h3>
+					<a href="$loop.it.link()" :text="$loop.it.title"></a>
+				</h3>
+				<p :text="$loop.it.description"></p>
+			</article>
+		</div>
+	</main>
+</body>

@@ -1,0 +1,45 @@
+<extend template="base.shtml">
+
+<title id="title">Opinions on Software & Technology | PsionicAlch</title>
+
+<head id="head">
+	<meta name="description" content="Personal opinions and commentary on software development, artificial intelligence, open-source software, vendor lock-in, proprietary ecosystems, and the wider technology industry.">
+	<meta name="author" content="Jean-Jacques Strydom">
+	<meta name="robots" content="index, follow">
+
+	<link rel="canonical" href="https://psionicalch.github.io/vim/">
+
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="PsionicAlch">
+	<meta property="og:title" content="Opinions on Software & Technology | PsionicAlch">
+	<meta property="og:description" content="Personal opinions and commentary on software development, artificial intelligence, open-source software, vendor lock-in, proprietary ecosystems, and the wider technology industry.">
+	<meta property="og:url" content="https://psionicalch.github.io/vim/">
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Opinions on Software & Technology | PsionicAlch">
+	<meta name="twitter:description" content="Personal opinions and commentary on software development, artificial intelligence, open-source software, vendor lock-in, proprietary ecosystems, and the wider technology industry.">
+</head>
+
+<body id="body">
+	<main class="home">
+		<h1>Opinions</h1>
+
+		<p>I've got a few things to say about the technology industry, and I'm not particularly interested in keeping them to myself. From the growing obsession with artificial intelligence and the questionable decisions made by major tech companies to vendor lock-in, subscription fatigue, and the endless parade of JavaScript dependencies, there's plenty worth discussing. I believe that software should empower the people using it, not make them dependent on the companies selling it. Sometimes I'll agree with the popular opinion. More often than not, I probably won't. These are my thoughts, my arguments, and occasionally my rants about the direction technology is heading. Feel free to disagree. I certainly won't take it personally.</p>
+
+		<h2>Articles</h2>
+
+		<p :if="$page.leaves().len.eq(0)">
+			Yeah... I'm still working on writing some articles.
+			Just give me a sec and come back later.
+		</p>
+
+		<div class="article-grid" :loop="$page.leaves()">
+			<article class="article-card">
+				<h3>
+					<a href="$loop.it.link()" :text="$loop.it.title"></a>
+				</h3>
+				<p :text="$loop.it.description"></p>
+			</article>
+		</div>
+	</main>
+</body>

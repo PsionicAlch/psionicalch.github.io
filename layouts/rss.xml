@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+
+    <channel>
+        <title>PsionicAlch</title>
+        <link :text="$site.host_url"></link>
+        <description>Software, freedom, and the joy of understanding how things actually work.</description>
+        <language>en-us</language>
+        <generator>Zine -- https://zine-ssg.io</generator>
+
+        <atom:link
+            href="$site.host_url.addPath($page.alternative('rss').link())"
+            rel="self"
+            type="application/rss+xml"
+        />
+
+        <lastBuildDate :text="$build.generated.formatHTTP()"></lastBuildDate>
+
+        <ctx :loop="$site.pages()">
+            <ctx :if="$loop.it.custom.get?('rss')">
+                <ctx :if="$loop.it.draft.not()">
+                    <item>
+                        <title :text="$loop.it.title"></title>
+
+                        <link :text="$site.host_url.addPath($loop.it.link())"></link>
+
+                        <guid isPermaLink="true"
+                            :text="$site.host_url.addPath($loop.it.link())"
+                        ></guid>
+
+                        <pubDate :text="$loop.it.date.formatHTTP()"></pubDate>
+
+                        <description :text="$loop.it.description"></description>
+
+                        <content:encoded :text="$loop.it.content()"></content:encoded>
+                    </item>
+                </ctx>
+            </ctx>
+        </ctx>
+    </channel>
+</rss>

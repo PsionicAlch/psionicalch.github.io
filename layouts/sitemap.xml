@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <ctx :loop="$site.pages()">
+        <url :if="$loop.it.draft.not()">
+            <loc :text="$site.host_url.addPath($loop.it.link())"></loc>
+        </url>
+    </ctx>
+</urlset>

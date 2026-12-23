@@ -50,6 +50,7 @@ nav {
   padding: 1rem 0;
   display: flex;
   flex-direction: row;
+  align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid;
 }
@@ -58,33 +59,109 @@ nav h3 {
   font-weight: normal;
 }
 
-nav ul {
-  display: flex;
-  flex-direction: row;
+nav > ul {
+  display: none;
+}
+
+nav details {
+  display: block;
+  position: relative;
+}
+
+nav details summary {
+  cursor: pointer;
   list-style: none;
+}
+
+nav details summary::-webkit-details-marker {
+  display: none;
+}
+
+nav details summary:focus-visible {
+  outline: 2px solid var(--blue2);
+  outline-offset: 4px;
+}
+
+nav details summary span {
+  display: block;
+  width: 1.5rem;
+  height: 2px;
+  margin: 5px;
+  background: var(--fg);
+}
+
+nav details ul {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  margin: 0;
+  list-style-type: " ";
+  white-space: nowrap;
+  background: var(--bg1);
+  border: 1px solid var(--bg2);
+  z-index: 10;
+}
+
+nav details[open] ul {
+  display: flex;
+}
+
+@media (min-width: 48rem) {
+  nav > ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav details {
+    display: none;
+  }
 }
 
 footer {
   padding: 1rem 0;
-  display: grid;
+  /* display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  justify-content: space-between;
+  justify-content: space-between; */
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
   border-top: 1px solid;
 }
 
-footer p:nth-of-type(2) {
-  place-self: center;
-}
-
 footer ul {
-  display: flex;
-  flex-direction: row;
-  list-style: none;
-  place-self: end;
+  display: none;
 }
 
 footer p a:hover {
   text-decoration: underline;
+}
+
+
+@media (min-width: 75rem) {
+  footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: space-between;
+  }
+
+  footer p:nth-of-type(2) {
+    place-self: center;
+  }
+
+  footer ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    place-self: end;
+  }
 }
 
 main {
@@ -102,6 +179,18 @@ main ul {
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  list-style-type: " ";
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+main h1 {
+  margin-bottom: 1rem;
+}
+
+main h2 {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
 }
 
 .container {
