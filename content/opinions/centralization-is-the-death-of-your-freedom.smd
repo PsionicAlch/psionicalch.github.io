@@ -1,0 +1,25 @@
+---
+.title = "Centralization is the Death of Your Freedom",
+.description = "An exploration of centralization, dependence, and the price of surrendering control.",
+.date = .date("2026-12-24T00:00:00"),
+.authors = ["Jean-Jacques Strydom"],
+.layout = "articles.shtml",
+.draft = true,
+.custom = {
+    "rss": true,
+},
+---
+
+In the age of the internet is all too common for us to spend the majority of our lives online. Think about just how common it is for us to store all our pictures in the cloud or to do banking online. You probably know at least one person in your life who runs an online business or refers to themselves as an influencer. After 2020 how many of us started using platforms like Discord to socialise with our friends online? The internet has become a pivotal part in all of our lives and yet how much control do we truly have over these platforms that we are so reliant?
+
+# A Loss of Revenue
+
+In mid 2025 Rochelle Marinato lost a fight with Meta's AI that resulted in a [75% drop in revenue for her online business]($link.url('https://www.nine.com.au/australia-news/video-of-three-dogs-lands-australian-business-owner-in-trouble-20250715-p5zf9v.html').new(true)), Pilates World Australia. Rochelle posted a short video of three dogs staring out of a window to her personal account, which is completely innocent but Meta's AI didn't think so. The video got flagged for "breaching community guidelines around child sexual exploitation, abuse and nudity" which got her personal account suspended. Her business profile, which was linked to her personal account, was suspended shortly afterwards. She appealed the decision and even sent over 22 emails to Meta but the same AI that flagged the video also denied her appeal. Just like that her largest source of sales and traffic was taken offline because an AI hallucinated and she had no way of getting into contact with an actual person to take a look at her case. 
+
+In December of 2025 Jed Zimmer, a fitness coach who got the majority of his new clients from people viewing his Instagram posts, [got his account automatically suspended by Meta's AI]($link.url('https://www.nine.com.au/australia-news/instagram-meta-account-disabled-child-exploitation-20260305-p5o82w.html').new(true)) for, you guessed it, violating Meta's community standards regarding child sexual exploitation, abuse or nudity. He estimated that he lost around A$50,000 because during the time his account was offline he went from getting 3 to 5 new clients a week to just one or two the whole time his account was offline. He did everything in his power to try and get in touch with an actual person at Meta that can take a look at his account to see that the issue was completely nonsense, even going as far as to hire cybersecurity companies to try and help him, but it was only after he went to 9news and they contacted Meta on his behalf that he got his account back.  
+
+Meta doesn't just target smaller businesses, in mid 2023 a Canadian company called [Mine & Yours lost access to their account for the third time]($link.url('https://retail-insider.com/retail-insider/2023/12/small-businesses-in-canada-battle-unfair-instagram-suspensions-a-tale-of-lost-revenue-and-accountability-demands-feature-interviews/').new(true)) just before opening their new location in Toronto. Just like before, Instagram was a pivotal part the company's marketing and sales pipeline. They posted 20 new stories a day with around 60% of those items being sold. They had around 60k followers on their Instagram page. So by no means were they a small company and yet that still didn't stop Meta's AI from hallucinating and banning them due to "counterfeiting goods". The company ended up losing C$100,000 or more due to the loss of their Instagram account and no matter how hard they tried to get in touch with Meta they were unable to.
+
+# The Death of Free Speech
+
+

@@ -1,0 +1,42 @@
+main > header {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--bg2);
+}
+
+main > header h1 {
+  margin-bottom: 0.5rem;
+}
+
+main > header p {
+  color: var(--fg3);
+  font-size: 0.9rem;
+}
+
+article {
+  line-height: 1.8;
+}
+
+article p {
+  margin-bottom: 1.5rem;
+}
+
+article h2 {
+  margin-top: 2rem;
+}
+
+article h3 {
+  margin-top: 1.5rem;
+}
+
+article pre {
+  overflow-x: auto;
+  padding: 1rem;
+  margin: 1.5rem 0;
+  background: var(--bg_h);
+  border: 1px solid var(--bg2);
+}
+
+article :not(pre) > code {
+  background: var(--bg_s);
+  padding: 0.15rem 0.4rem;
+}
